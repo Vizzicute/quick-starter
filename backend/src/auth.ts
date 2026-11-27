@@ -2,7 +2,7 @@ import { betterAuth } from 'better-auth';
 import { prismaAdapter } from 'better-auth/adapters/prisma';
 import { admin } from 'better-auth/plugins';
 import { dash } from '@better-auth/infra';
-import { PrismaService } from 'src/prisma/prisma.service.js';
+import { PrismaService } from './prisma/prisma.service.js';
 
 const isProd = process.env.NODE_ENV === 'production';
 
